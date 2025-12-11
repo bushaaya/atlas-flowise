@@ -26,6 +26,9 @@ ENV NODE_OPTIONS=--max-old-space-size=8192
 
 WORKDIR /usr/src
 
+ENV CI=true
+ENV NODE_OPTIONS=--max-old-space-size=4096
+
 # Copy app source
 COPY . .
 
